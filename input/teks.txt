@@ -1,0 +1,2 @@
+Halo dunia! Ini adalah contoh teks untuk dihitung.
+Program ini akan menghitung semua karakter termasuk huruf, angka111229, dan simbol ?/?.
